@@ -62,6 +62,11 @@
    Other programs can use the same catalog and audit, but need their own
    inventory rendering until the existing renderer supports them.
 
+Use the signed-in browser workflow for live catalog updates. The legacy
+`python -m src.adapters.epri` command assumes specific Program 228 exports
+and saved auth. It is not a resume command: re-resolving an item with a
+provisional sibling row can replace an already verified catalog entry.
+
 ## Stop conditions
 
 | Signal | Action |
