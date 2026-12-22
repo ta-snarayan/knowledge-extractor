@@ -1,0 +1,7 @@
+output/
+_staging/
+.auth/
+.playwright-mcp/
+.venv/
+__pycache__/
+*.py[cod]
